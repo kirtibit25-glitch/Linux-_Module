@@ -1,0 +1,11 @@
+kirti@DESKTOP-NA7TH6N:~$ pwd
+/home/kirti
+kirti@DESKTOP-NA7TH6N:~$ cd /
+kirti@DESKTOP-NA7TH6N:/$ cd ~
+kirti@DESKTOP-NA7TH6N:~$ cd ..
+kirti@DESKTOP-NA7TH6N:/home$ cd -
+/home/kirti
+kirti@DESKTOP-NA7TH6N:~$ realpath .
+/home/kirti
+kirti@DESKTOP-NA7TH6N:~$
+

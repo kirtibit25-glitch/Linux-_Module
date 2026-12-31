@@ -1,0 +1,8 @@
+kirti@DESKTOP-NA7TH6N:~$ cd ~
+kirti@DESKTOP-NA7TH6N:~$ mkdir Linux_Practice
+kirti@DESKTOP-NA7TH6N:~$ cd Linux_Practice
+kirti@DESKTOP-NA7TH6N:~/Linux_Practice$ mkdir Docs Data Scripts Backup
+kirti@DESKTOP-NA7TH6N:~/Linux_Practice$ ls
+Backup  Data  Docs  Scripts
+kirti@DESKTOP-NA7TH6N:~/Linux_Practice$
+
